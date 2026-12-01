@@ -1,4 +1,4 @@
-# Test count (G7 honesty check), 2026-11-22 20:09 UTC
+# Test count (G7 honesty check), 2026-12-01 06:42 UTC
 
 Every evaluated configuration counts. Several are rough counts, documented in the script, and the total is a lower-bound order of magnitude.
 
