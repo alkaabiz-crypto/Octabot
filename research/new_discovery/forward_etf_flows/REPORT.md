@@ -1,9 +1,9 @@
-# ETF-flow forward PAPER test, STR-046 (2026-11-30 06:54 UTC)
+# ETF-flow forward PAPER test, STR-046 (2026-12-01 06:54 UTC)
 
 Rules: `FORWARD_RULES.md` (frozen 2026-11-20). Paper only.
 
 - 0 closed trades (first look at 40; futility check at 20)
-- New signals recorded this run: 0; new closed trades: 0
+- New signals recorded this run: 2; new closed trades: 0
 - Open/pending BTC: {"signal_day": "2026-11-20", "side": -1, "entry_day": "2026-11-22", "entry": 60215.78, "exit_due": "2026-12-12"}
-- Latest BTC signal day 2026-11-27: z -1.92
-- Latest ETH signal day 2026-11-27: z -0.71
+- Latest BTC signal day 2026-11-30: z -1.61
+- Latest ETH signal day 2026-11-30: z -0.79
