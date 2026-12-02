@@ -1,13 +1,11 @@
 # Gold daily briefing
 
-Generated 2026-12-01 03:25 UTC. Events: weekly economic calendar (high impact only).
+Generated 2026-12-02 03:25 UTC. Events: weekly economic calendar (high impact only).
 
 ## High-impact events in the next 48 hours
 
 | UTC | New York | Currency | Event | Forecast | Previous | Gold's usual 4 h move after it |
 |---|---|---|---|---|---|---|
-| Tue 01 08:15 | 03:15 | AUD | RBA Gov Bullock Speaks | - | - |  |
-| Wed 02 00:30 | 19:30 | AUD | GDP q/q | 0.5% | 0.4% |  |
 | Wed 02 07:30 | 02:30 | CHF | CPI m/m | -0.2% | 0.2% |  |
 
 ## What this means
@@ -18,10 +16,10 @@ Generated 2026-12-01 03:25 UTC. Events: weekly economic calendar (high impact on
 
 ## Paper test (KST + session VWAP BUY)
 
-- Data to 2026-12-01 00:00 UTC; KST below its signal line.
-- CHOSEN_48H_TIME_STOP: 5 closed legs; no open leg.
-- ORIGINAL: 5 closed legs; no open leg.
+- Data to 2026-12-02 00:00 UTC; KST below its signal line.
+- CHOSEN_48H_TIME_STOP: 6 closed legs; no open leg.
+- ORIGINAL: 6 closed legs; no open leg.
 - DOLLAR_FALLING: 0 closed legs; no open leg.
-- VOL_LOW: 0 closed legs; no open leg.
+- VOL_LOW: 1 closed legs; no open leg.
 
 Research record, not financial advice.

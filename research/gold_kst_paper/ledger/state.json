@@ -1,11 +1,11 @@
 {
- "last_bar_utc": "2026-12-01 00:00",
+ "last_bar_utc": "2026-12-02 00:00",
  "CHOSEN_48H_TIME_STOP": {
-  "legs": 5,
+  "legs": 6,
   "open_leg_since": null
  },
  "ORIGINAL": {
-  "legs": 5,
+  "legs": 6,
   "open_leg_since": null
  },
  "DOLLAR_FALLING": {
@@ -13,7 +13,7 @@
   "open_leg_since": null
  },
  "VOL_LOW": {
-  "legs": 0,
+  "legs": 1,
   "open_leg_since": null
  },
  "kst_above_signal": false
