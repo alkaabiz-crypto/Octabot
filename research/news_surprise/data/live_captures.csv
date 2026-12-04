@@ -1,0 +1,2 @@
+kind,release_utc,first_seen_utc,seconds_after_release,clock_offset_s,polls,period,values,forecast,surprise_score,status
+NFP,2026-12-04 13:30:00,2026-12-04 13:30:49.994,49.994,-0.17,64,2026-M11,"{""CES0000000001"": 159209.0, ""LNS14000000"": 4.0}","{""Non-Farm Employment Change"": ""92K"", ""Unemployment Rate"": ""4.1%""}",-166.0,ok
