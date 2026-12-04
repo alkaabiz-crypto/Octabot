@@ -6,5 +6,5 @@
 - freshness: pivot_reversal_paper 3h/54h, eth_pivot_paper 3h/54h, gold_kst_paper 51h/54h, gold_kst_risk_paper 51h/54h
 - ledgers: consistent
 - outputs: gold_kst_paper/ledger/STATUS.md not regenerated today; gold_kst_risk_paper/ledger/STATUS.md not regenerated today
-- git: pending
+- git: pushed and verified, data commit 0372a1e2
 - failures: execute gold_kst_paper: LedgerChangedError: CHOSEN_48H_TIME_STOP: recorded leg 5 (2026-11-25 19:00) changed; investigate before continuing | execute gold_kst_risk_paper: LedgerChangedError: STOP2ATR_CLOSE_BEFORE_NEWS: recorded leg 5 (2026-11-25 19:00) changed; investigate before continuing | gold_kst_paper/ledger/STATUS.md not regenerated today | gold_kst_risk_paper/ledger/STATUS.md not regenerated today
