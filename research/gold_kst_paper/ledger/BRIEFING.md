@@ -1,16 +1,10 @@
 # Gold daily briefing
 
-Generated 2026-12-04 03:25 UTC. Events: weekly economic calendar (high impact only).
+Generated 2026-12-05 03:24 UTC. Events: weekly economic calendar (high impact only).
 
 ## High-impact events in the next 48 hours
 
-| UTC | New York | Currency | Event | Forecast | Previous | Gold's usual 4 h move after it |
-|---|---|---|---|---|---|---|
-| Fri 04 13:30 | 08:30 | CAD | Employment Change | 19.2K | -4.7K |  |
-| Fri 04 13:30 | 08:30 | CAD | Unemployment Rate | 6.7% | 6.7% |  |
-| Fri 04 13:30 | 08:30 | USD | Average Hourly Earnings m/m | 0.3% | 0.4% | not measured |
-| Fri 04 13:30 | 08:30 | USD | Non-Farm Employment Change | 92K | 165K | 2.4× ATR (normal day 1.2×) |
-| Fri 04 13:30 | 08:30 | USD | Unemployment Rate | 4.1% | 4.1% | not measured |
+None.
 
 ## What this means
 
