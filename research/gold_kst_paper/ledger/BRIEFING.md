@@ -1,6 +1,6 @@
 # Gold daily briefing
 
-Generated 2026-12-05 03:24 UTC. Events: weekly economic calendar (high impact only).
+Generated 2026-12-06 03:25 UTC. Events: weekly economic calendar (high impact only).
 
 ## High-impact events in the next 48 hours
 

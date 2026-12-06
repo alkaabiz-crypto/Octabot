@@ -1,0 +1,2 @@
+nfp_release_utc,reference_month,adp_release_utc,adp_actual_k,adp_consensus_k,signal,direction,entry_utc,entry_price,exit_utc,exit_price,risk_R_price,r_primary,r_stress,status
+2026-12-04 13:30,2026-11,2026-12-02 13:15,76.0,80.0,-1,SELL,2026-12-04 13:00,3649.199,2026-12-04 14:30,3716.730,19.468,-3.4688,-3.4791,ok
